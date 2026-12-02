@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-11-30T22:13:12+00:00",
- "total": 555,
+ "atualizado_em": "2026-12-02T06:46:30+00:00",
+ "total": 563,
  "vistas": [
   "abler:385947",
   "abler:389347",
@@ -11,6 +11,7 @@
   "abler:397974",
   "abler:398076",
   "abler:401274",
+  "abler:407281",
   "geekhunter:12c30e64d15e35ebee77c2ec8c3d453b2dc9322443841df5ed251eb6846c4796",
   "geekhunter:22495b7cbe6b5cf0e5863baeee1f872351d3d7ce955f0e849e0747ce8117707d",
   "geekhunter:373410e8a3563095b64381b025672c7ca62438c3269ef4f57053261508f5b6d4",
@@ -218,6 +219,7 @@
   "linkedin:4479841635",
   "linkedin:4480141964",
   "linkedin:4480259737",
+  "linkedin:4480590677",
   "linkedin:4480710251",
   "linkedin:4480854580",
   "linkedin:4481192058",
@@ -298,8 +300,10 @@
   "linkedin:4494645349",
   "linkedin:4494650437",
   "linkedin:4494651155",
+  "linkedin:4494870253",
   "linkedin:4494940390",
   "linkedin:4495034936",
+  "linkedin:4495053715",
   "linkedin:4495812273",
   "linkedin:4495816745",
   "mentoradados:10084",
@@ -329,6 +333,7 @@
   "mentoradados:14182",
   "mentoradados:14319",
   "mentoradados:14515",
+  "mentoradados:14910",
   "mentoradados:6135",
   "mentoradados:6181",
   "mentoradados:6223",
@@ -544,6 +549,8 @@
   "vagas:2841806",
   "vagas:2842248",
   "vagas:2843817",
+  "vagas:2845288",
+  "wwr:affirm-implementation-specialist-i",
   "wwr:american-society-of-anesthesiologists-summer-intern-quality-health-policy-economics-remote",
   "wwr:business-web-solutions-web-developer-intern",
   "wwr:bybit-animator-intern",
@@ -556,6 +563,7 @@
   "wwr:pinterest-software-engineer-intern-2027-usa",
   "wwr:pinterest-solutions-engineer-intern-2027-usa",
   "wwr:prismfly-product-data-analyst-internship",
-  "wwr:ritual-software-engineer-intern"
+  "wwr:ritual-software-engineer-intern",
+  "wwr:vetsez-junior-appian-integration-developer-remote-opportunity"
  ]
 }
