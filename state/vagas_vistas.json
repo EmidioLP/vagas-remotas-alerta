@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-03T11:14:26+00:00",
- "total": 567,
+ "atualizado_em": "2026-12-04T18:00:30+00:00",
+ "total": 572,
  "vistas": [
   "abler:385947",
   "abler:389347",
@@ -307,6 +307,7 @@
   "linkedin:4495405912",
   "linkedin:4495812273",
   "linkedin:4495816745",
+  "linkedin:4496140133",
   "mentoradados:10084",
   "mentoradados:10143",
   "mentoradados:10951",
@@ -537,6 +538,8 @@
   "solides:959071",
   "solides:961211",
   "solides:961795",
+  "solides:961986",
+  "solides:961994",
   "trampos:773874",
   "trampos:774266",
   "trampos:774963",
@@ -568,6 +571,8 @@
   "wwr:pinterest-solutions-engineer-intern-2027-usa",
   "wwr:prismfly-product-data-analyst-internship",
   "wwr:ritual-software-engineer-intern",
+  "wwr:sezzle-junior-software-engineer-argentina",
+  "wwr:sezzle-junior-software-engineer-brazil",
   "wwr:vetsez-junior-appian-integration-developer-remote-opportunity"
  ]
 }
