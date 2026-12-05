@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-04T18:00:30+00:00",
- "total": 572,
+ "atualizado_em": "2026-12-05T18:05:08+00:00",
+ "total": 580,
  "vistas": [
   "abler:385947",
   "abler:389347",
@@ -290,6 +290,7 @@
   "linkedin:4492032730",
   "linkedin:4492053573",
   "linkedin:4492652454",
+  "linkedin:4492672070",
   "linkedin:4492750873",
   "linkedin:4492760135",
   "linkedin:4493680160",
@@ -308,6 +309,7 @@
   "linkedin:4495812273",
   "linkedin:4495816745",
   "linkedin:4496140133",
+  "linkedin:4497556226",
   "mentoradados:10084",
   "mentoradados:10143",
   "mentoradados:10951",
@@ -337,6 +339,7 @@
   "mentoradados:14515",
   "mentoradados:14910",
   "mentoradados:15020",
+  "mentoradados:15053",
   "mentoradados:6135",
   "mentoradados:6181",
   "mentoradados:6223",
@@ -410,6 +413,7 @@
   "querovagastech:a2403baa-ca8e-4e0f-87d7-4884439d6fc9",
   "querovagastech:a4ad82da-05f8-42fe-bbcc-55507169ee9f",
   "querovagastech:a760d4dc-e268-4350-b8df-796599f9dd8b",
+  "querovagastech:af5d1b98-8a25-4251-add4-b1a0718573a0",
   "querovagastech:afd2a86e-9360-4c27-afee-921a41de42f2",
   "querovagastech:b3bdef97-58f2-4424-93c9-42c53ceb0c8c",
   "querovagastech:b3c11465-e158-428c-b857-8d45427a6c11",
@@ -573,6 +577,10 @@
   "wwr:ritual-software-engineer-intern",
   "wwr:sezzle-junior-software-engineer-argentina",
   "wwr:sezzle-junior-software-engineer-brazil",
+  "wwr:sezzle-junior-software-engineer-chile",
+  "wwr:sezzle-junior-software-engineer-colombia",
+  "wwr:sezzle-junior-software-engineer-mexico",
+  "wwr:sezzle-junior-software-engineer-turkey",
   "wwr:vetsez-junior-appian-integration-developer-remote-opportunity"
  ]
 }
