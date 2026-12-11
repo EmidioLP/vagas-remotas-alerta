@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-10T00:10:24+00:00",
- "total": 591,
+ "atualizado_em": "2026-12-11T02:35:10+00:00",
+ "total": 596,
  "vistas": [
   "abler:385947",
   "abler:389347",
@@ -21,6 +21,7 @@
   "geekhunter:64f1019bcbb61fc017ce3c3bdb8b624827a71f7363efd8a2ca0cc562de514493",
   "geekhunter:93ab9f575cba5de3868e54bc5d7746e6ec19d590590715a80e2447c05ec19e03",
   "geekhunter:b9bb10f9ab349440de084da44e2771eebd7002b1f320500b8f06e6840ca81d4d",
+  "geekhunter:c03fa7e339b822b26a9820c6546e9fcca7478ab7b83db1fc0b36a2f999419758",
   "geekhunter:c6193a2a35f2c92db8e5cabf3ecde253e744678ea0a76fbfec2d6c988f5ef6e9",
   "geekhunter:e5f671ee2bf00be5ab543d1a55e8f0c060ce236938092857cf591d070cbb811f",
   "geekhunter:f1589e340332a916bed9f9b2e1c71eb2b7e93a33a44c00b8d57c2405acda66f5",
@@ -297,6 +298,7 @@
   "linkedin:4492760135",
   "linkedin:4493680160",
   "linkedin:4493835606",
+  "linkedin:4493899369",
   "linkedin:4493925734",
   "linkedin:4493971011",
   "linkedin:4493972772",
@@ -316,6 +318,7 @@
   "linkedin:4497476058",
   "linkedin:4497556226",
   "linkedin:4498427275",
+  "linkedin:4500856506",
   "mentoradados:10084",
   "mentoradados:10143",
   "mentoradados:10951",
@@ -555,6 +558,7 @@
   "solides:961986",
   "solides:961994",
   "solides:964575",
+  "solides:965526",
   "trampos:773874",
   "trampos:774266",
   "trampos:774963",
@@ -592,6 +596,7 @@
   "wwr:sezzle-junior-software-engineer-colombia",
   "wwr:sezzle-junior-software-engineer-mexico",
   "wwr:sezzle-junior-software-engineer-turkey",
+  "wwr:solvative-junior-boomi-developer",
   "wwr:vetsez-junior-appian-integration-developer-remote-opportunity"
  ]
 }
